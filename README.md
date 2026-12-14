@@ -4,9 +4,9 @@
 ## 💫 About Me
 I'm an independent 16 year old developer living in Italy.
 
-🔭 I’m currently working on ViennaDotNet and translating various projects in Italian
+🔭 I’m currently working on Registro Elettronico, occasionaly working on Solace and translating various projects in Italian
 
-👯 Looking for people to collaborate on ViennaDotNet
+👯 Looking for people to collaborate on Registro Elettronico
 
 👨‍💻 All of my projects are available here on GitHub!
 
@@ -27,11 +27,7 @@ I'm an independent 16 year old developer living in Italy.
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=LNLenost&theme=dark&no-frame=false&no-bg=true&margin-w=4)
-    
-
-## 📈 Top Repositories
-![](https://github-contributor-stats.vercel.app/api?username=LNLenost&limit=5&theme=dark&combine_all_yearly_contributions=true)
-    
+      
 ---
 
 [![](https://visitcount.itsvg.in/api?id=LNLenost&icon=0&color=0)](https://visitcount.itsvg.in)
