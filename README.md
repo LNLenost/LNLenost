@@ -2,7 +2,7 @@
 <!--  -->
 
 ## 💫 About Me
-I'm an independent 16 year old developer living in Italy.
+I'm an independent developer.
 
 🔭 I’m currently working on Registro Elettronico, occasionaly working on Solace and translating various projects in Italian
 
